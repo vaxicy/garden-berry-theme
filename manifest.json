@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "version": "1.0.0",
   "name": "Garden Berry Theme",
-  "description": "A vintage botanical Chrome theme with a deep wild-berry frame, a bamboo-green toolbar and a soft ylang-yellow New Tab Page.",
+  "description": "A vintage botanical Chrome theme with a deep wild-berry frame, a bamboo-green toolbar and a soft pastel-green New Tab Page.",
   "icons": {
     "128": "logo/logo.png"
   },
@@ -19,7 +19,7 @@
       "toolbar_button_icon":          [74, 25, 48],
       "omnibox_background":           [255, 255, 255],
       "omnibox_text":                 [74, 25, 48],
-      "ntp_background":               [255, 243, 194],
+      "ntp_background":               [233, 241, 200],
       "ntp_text":                     [98, 30, 62],
       "ntp_link":                     [74, 25, 48],
       "ntp_header":                   [102, 116, 54],
