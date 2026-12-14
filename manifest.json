@@ -19,7 +19,7 @@
       "toolbar_button_icon":          [74, 25, 48],
       "omnibox_background":           [255, 255, 255],
       "omnibox_text":                 [74, 25, 48],
-      "ntp_background":               [255, 236, 142],
+      "ntp_background":               [255, 243, 194],
       "ntp_text":                     [98, 30, 62],
       "ntp_link":                     [74, 25, 48],
       "ntp_header":                   [102, 116, 54],
